@@ -1,0 +1,22 @@
+Seeded data
+DB01 expected [12] found [12]
+DB02 expected [1] found [1]
+DB03 expected [14] found [14]
+DB04 expected [22] found [22]
+DB05 expected [23] found [23]
+DB06 expected [] found []
+After corrections
+DB01 expected [] found []
+DB02 expected [] found []
+DB03 expected [] found []
+DB04 expected [] found []
+DB05 expected [] found []
+DB06 expected [] found []
+Free-event charge regression
+DB01 expected [] found []
+DB02 expected [] found []
+DB03 expected [] found []
+DB04 expected [] found []
+DB05 expected [] found []
+DB06 expected [11] found [11]
+PASS - all 18 comparisons matched
